@@ -1,0 +1,8 @@
+Video URL:
+https://tnagebagbaby32.github.io/player/?list=https://raw.githubusercontent.com/tnagebagbaby32/d8307ac715e4df76/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://tnagebagbaby32.github.io/player/?list=https://raw.githubusercontent.com/tnagebagbaby32/d8307ac715e4df76/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Subtitles:
+  - eng (Toonworld4all.me): https://user-images.lasyhost.tech/subtitles/5e14a0722e8e4ae0652733f0d3782306.ass
